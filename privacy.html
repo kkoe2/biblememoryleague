@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Bible Memory League</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a href="index.html">Bible Memory League</a></header>
+<nav><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></nav>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: December 16, 2026</p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Your voice never leaves your iPhone.</strong> Recitations are turned into text on the phone. The recording is kept in a temporary file only until it's checked (a few seconds), then deleted.</li>
+<li>We store your memorization progress so it's backed up and can sync between your devices.</li>
+<li>Other people only ever see your <strong>display name</strong> and <strong>verse count</strong> on the leaderboard.</li>
+<li>No ads, no selling data, no tracking across other apps.</li>
+</ul>
+
+<h2>What we collect</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it's stored</th></tr>
+<tr><td>Display name (you choose it)</td><td>Leaderboard</td><td>Our database (Supabase)</td></tr>
+<tr><td>Account ID; your email if you sign in with Apple or Google (with Apple you can hide your email, and we then receive a private relay address)</td><td>Sign-in and backup</td><td>Supabase Auth</td></tr>
+<tr><td>Anonymous ID and a daily count of ESV/NIV chapters opened (no name, no progress)</td><td>Keeping within the Bible publishers' limits</td><td>Our database; counts are deleted after 40 days</td></tr>
+<tr><td>Memorization progress: which verses you know, dates memorized, next check-in, translation used</td><td>Backup, sync, ranks</td><td>Our database</td></tr>
+<tr><td>Saved passages (names you give them and the verse range)</td><td>Backup and sync</td><td>Our database</td></tr>
+<tr><td>Recitation results (passage, verses passed, typed or spoken, which recognizer)</td><td>Ranks and checking quality</td><td>Our database</td></tr>
+<tr><td>App usage counts (for example "a recitation finished: 3 of 4 verses")</td><td>Improving the app</td><td>PostHog (analytics)</td></tr>
+</table>
+<p>We do <strong>not</strong> collect audio recordings, transcripts of what you said, Scripture text you typed, contacts, location, or advertising identifiers. Achievements and app settings stay on your iPhone.</p>
+
+<h2>Services we use</h2>
+<ul>
+<li><strong>Supabase</strong> stores your account and progress.</li>
+<li><strong>PostHog</strong> receives usage events (no names, no Scripture text, no transcripts). Once you join the leaderboard or sign in, they are linked to your account ID.</li>
+<li><strong>Apple</strong> or <strong>Google</strong> (only if you choose to sign in with them) confirms who you are.</li>
+<li><strong>Bible texts</strong> are downloaded from the Free Use Bible API (bible.helloao.org). The ESV and NIV are read through our own server from Crossway's ESV API and API.Bible. Opening an ESV or NIV chapter needs an anonymous ID (created automatically, nothing else attached) so we can count requests. The publishers receive only the book and chapter, never your ID. Your progress is backed up only after you join the leaderboard or sign in.</li>
+</ul>
+
+<h2>Reports you send</h2>
+<p>If you tap <em>Judged wrong?</em> and choose to send the report, it contains the passage, the translation, and what the phone heard you say. Nothing is sent unless you send it yourself.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li><strong>Export:</strong> Settings → Account → Export my progress (a spreadsheet of your verses and dates).</li>
+<li><strong>Delete:</strong> Settings → Account → Delete account permanently deletes your account, backup and leaderboard entry. If you signed in with Apple, we also ask Apple to revoke the app's access. You can erase the progress on your iPhone at the same time.</li>
+<li><strong>Notifications:</strong> check-in reminders are local to your iPhone and can be turned off in Settings.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app isn't directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we'll update this page and the date above.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:koemmunityenterprises@gmail.com">koemmunityenterprises@gmail.com</a></p>
+</main>
+</body>
+</html>
